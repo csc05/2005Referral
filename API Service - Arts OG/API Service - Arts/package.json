@@ -1,0 +1,22 @@
+{
+  "name": "api-service-arts",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --experimental-vm-modules node_modules/mocha/bin/mocha --exit --recursive --extensions mjs"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "chai": "^4.3.7",
+    "chai-as-promised": "^8.0.1",
+    "mocha": "^10.2.0",
+    "nock": "^13.3.0",
+    "supertest": "^6.3.3"
+  }
+}
